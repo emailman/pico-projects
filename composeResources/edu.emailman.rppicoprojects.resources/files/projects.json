@@ -1,0 +1,3219 @@
+[
+ {
+  "number": "B1",
+  "id": "1a",
+  "title": "Blink the Onboard LED",
+  "summary": "Blink the onboard LED once per second",
+  "difficulty": "Beginner",
+  "drawing": "led",
+  "photo": null,
+  "description": "Blink the onboard LED once per second",
+  "parts": [
+   "Raspberry Pi Pico"
+  ],
+  "wiring": [],
+  "notes": [
+   "Uses only the LED on the board, so there is nothing to wire."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B2",
+  "id": "1a-1",
+  "title": "Blink Two LEDs Together",
+  "summary": "Blink the LEDs on GP14 and GP15 once per second",
+  "difficulty": "Beginner",
+  "drawing": "led",
+  "photo": null,
+  "description": "Blink the LEDs on GPIO 14 and 15 once per second",
+  "parts": [
+   "Raspberry Pi Pico",
+   "2 LEDs",
+   "2 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP14"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP15"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B3",
+  "id": "1a-timer",
+  "title": "Blink with a Timer",
+  "summary": "Use a software timer to blink an LED twice per second",
+  "difficulty": "Beginner",
+  "drawing": "led",
+  "photo": null,
+  "description": "Use a software timer to blink an LED twice per second\nStop the timer and turn off the LED if CTRL-C is pressed",
+  "parts": [
+   "Raspberry Pi Pico",
+   "LED",
+   "Resistor, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED short leg",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B4",
+  "id": "1b",
+  "title": "Alternate Two LEDs",
+  "summary": "Alternate blinking two LEDs once per second",
+  "difficulty": "Beginner",
+  "drawing": "led",
+  "photo": null,
+  "description": "Alternate blinking two LEDs once per second",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Red LED",
+   "Blue LED",
+   "2 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "Red LED long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "Blue LED long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B5",
+  "id": "1b-toggle",
+  "title": "Alternate Two LEDs with Toggle",
+  "summary": "Alternate blinking two LEDs once per second (toggle version)",
+  "difficulty": "Beginner",
+  "drawing": "led",
+  "photo": null,
+  "description": "Alternate blinking two LEDs once per second",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Red LED",
+   "Blue LED",
+   "2 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "Red LED long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "Blue LED long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B6",
+  "id": "1c",
+  "title": "Pushbutton LED",
+  "summary": "Turn on an LED while a pushbutton is pressed and held",
+  "difficulty": "Beginner",
+  "drawing": "button",
+  "photo": null,
+  "description": "Turn on an LED when a pushbutton is pressed and held",
+  "parts": [
+   "Raspberry Pi Pico",
+   "LED",
+   "Pushbutton",
+   "Resistor, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED short leg",
+    "to": "GND"
+   },
+   {
+    "from": "Pushbutton, one side",
+    "to": "GP10"
+   },
+   {
+    "from": "Pushbutton, other side",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B7",
+  "id": "1d",
+  "title": "Two Buttons, Two LEDs",
+  "summary": "Turn on the red or green LED while switch 1 or switch 2 is held",
+  "difficulty": "Beginner",
+  "drawing": "button",
+  "photo": null,
+  "description": "Turn on the red LED when a switch 1 is pressed and held\nTurn on the green LED when a switch 2 is pressed and held",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Red LED",
+   "Green LED",
+   "2 pushbuttons",
+   "2 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "Red LED long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "Green LED long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   },
+   {
+    "from": "Switch 1 (left), one side",
+    "to": "GP10"
+   },
+   {
+    "from": "Switch 1 (left), other side",
+    "to": "GND"
+   },
+   {
+    "from": "Switch 2 (right), one side",
+    "to": "GP15"
+   },
+   {
+    "from": "Switch 2 (right), other side",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B8",
+  "id": "2a",
+  "title": "LEDs On and Off in Order",
+  "summary": "Turn 4 LEDs on in order, then off in order",
+  "difficulty": "Beginner",
+  "drawing": "leds",
+  "photo": null,
+  "description": "Turn on the LEDs in order (1-4)\nTurn off the LEDs in order (1-4)",
+  "parts": [
+   "Raspberry Pi Pico",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED.",
+   "The description mentions 4 LEDs, but this wiring uses 3."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B9",
+  "id": "2b",
+  "title": "LEDs On, Then Off in Reverse",
+  "summary": "Turn 4 LEDs on in order, then off in reverse order",
+  "difficulty": "Beginner",
+  "drawing": "leds",
+  "photo": null,
+  "description": "Turn on the LEDs in order (1-4)\nTurn off the LEDs in reverse order (4-1)",
+  "parts": [
+   "Raspberry Pi Pico",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED.",
+   "The description mentions 4 LEDs, but this wiring uses 3."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B10",
+  "id": "2c",
+  "title": "Blink Back and Forth",
+  "summary": "Blink each LED in order, then in reverse order",
+  "difficulty": "Beginner",
+  "drawing": "leds",
+  "photo": null,
+  "description": "Blink each LED in order (1-4)\nBlink each LED in reverse order (4-1)",
+  "parts": [
+   "Raspberry Pi Pico",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED.",
+   "The description mentions 4 LEDs, but this wiring uses 3."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B11",
+  "id": "2d",
+  "title": "Circulating LEDs",
+  "summary": "Circulate the LEDs in order (1-4) forever",
+  "difficulty": "Beginner",
+  "drawing": "leds",
+  "photo": null,
+  "description": "Circulate each LED in order (1-4) forever",
+  "parts": [
+   "Raspberry Pi Pico",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED.",
+   "The description mentions 4 LEDs, but this wiring uses 3."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B12",
+  "id": "2e",
+  "title": "Circulating LEDs in Reverse",
+  "summary": "Circulate the LEDs in reverse order (4-1) forever",
+  "difficulty": "Beginner",
+  "drawing": "leds",
+  "photo": null,
+  "description": "Circulate each LED in reverse order (4-1) forever",
+  "parts": [
+   "Raspberry Pi Pico",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED.",
+   "The description mentions 4 LEDs, but this wiring uses 3."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B13",
+  "id": "2f",
+  "title": "Button-Controlled LED Chase",
+  "summary": "Circulate the LEDs in order while a pushbutton is pressed",
+  "difficulty": "Beginner",
+  "drawing": "button",
+  "photo": null,
+  "description": "Circulate each LED in order (1-4) if a PB is pressed",
+  "parts": [
+   "Raspberry Pi Pico",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm",
+   "Pushbutton"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   },
+   {
+    "from": "Pushbutton, one side",
+    "to": "GP10"
+   },
+   {
+    "from": "Pushbutton, other side",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED.",
+   "The description mentions 4 LEDs, but this wiring uses 3."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B14",
+  "id": "2g",
+  "title": "Alternating LED Pairs",
+  "summary": "Alternate LEDs 1 & 3 with LEDs 2 & 4",
+  "difficulty": "Beginner",
+  "drawing": "leds",
+  "photo": null,
+  "description": "Alternate LED_1 & LED_3 on with LED_2 and LED_4",
+  "parts": [
+   "Raspberry Pi Pico",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED.",
+   "The description mentions 4 LEDs, but this wiring uses 3."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B15",
+  "id": "3bit-counter",
+  "title": "3-Bit Binary Counter",
+  "summary": "Count from 0 to 7 in binary using 3 LEDs",
+  "difficulty": "Beginner",
+  "drawing": "leds",
+  "photo": null,
+  "description": "Count from 0 to 7 in binary using 3 LEDs",
+  "parts": [
+   "Raspberry Pi Pico",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B16",
+  "id": "3a",
+  "title": "4-Bit Binary Counter",
+  "summary": "Count from 0 to 15 in binary using 4 LEDs",
+  "difficulty": "Beginner",
+  "drawing": "leds",
+  "photo": null,
+  "description": "Show a count of 0 to 15 in binary using 4 LEDs",
+  "parts": [
+   "Raspberry Pi Pico",
+   "4 LEDs",
+   "4 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED 4 long leg (through resistor)",
+    "to": "GP21"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B17",
+  "id": "3b",
+  "title": "Binary Count Up and Down",
+  "summary": "Count from 0 to 15 and back down to 0 in binary using 4 LEDs",
+  "difficulty": "Beginner",
+  "drawing": "leds",
+  "photo": null,
+  "description": "Show a count of 0 to 15 in binary using 4 LEDs, then show a counter of 15 to 0.\nRepeat forever.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "4 LEDs",
+   "4 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED 4 long leg (through resistor)",
+    "to": "GP21"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B18",
+  "id": "6a",
+  "title": "LED Dimmer",
+  "summary": "Control LED brightness with a potentiometer (PWM)",
+  "difficulty": "Beginner",
+  "drawing": "pot",
+  "photo": null,
+  "description": "Use a potentiometer to control the brightness of an LED using pulse width modulation (PWM)",
+  "parts": [
+   "Raspberry Pi Pico",
+   "LED",
+   "Resistor, 220-330 ohm",
+   "Potentiometer"
+  ],
+  "wiring": [
+   {
+    "from": "LED long leg (through resistor)",
+    "to": "GP13"
+   },
+   {
+    "from": "LED short leg",
+    "to": "GND"
+   },
+   {
+    "from": "Potentiometer middle pin",
+    "to": "GP26"
+   },
+   {
+    "from": "Potentiometer outer pins",
+    "to": "3V3 and GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B19",
+  "id": "8a",
+  "title": "Two-Tone Buzzer",
+  "summary": "Play a 1000 Hz or 2000 Hz tone depending on which pushbutton is pressed",
+  "difficulty": "Beginner",
+  "drawing": "buzzer",
+  "photo": null,
+  "description": "Play a 1000 Hz tone if the left pushbutton is pressed\nPlay a 2000 Hz tone if the right pushbutton is pressed",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Buzzer",
+   "2 pushbuttons"
+  ],
+  "wiring": [
+   {
+    "from": "Buzzer, one side",
+    "to": "GP16"
+   },
+   {
+    "from": "Buzzer, other side",
+    "to": "GND"
+   },
+   {
+    "from": "Left button, one side",
+    "to": "GP18"
+   },
+   {
+    "from": "Left button, other side",
+    "to": "3V3"
+   },
+   {
+    "from": "Right button, one side",
+    "to": "GP21"
+   },
+   {
+    "from": "Right button, other side",
+    "to": "3V3"
+   }
+  ],
+  "notes": [],
+  "libraries": []
+ },
+ {
+  "number": "B20",
+  "id": "11a",
+  "title": "Mary Had a Little Lamb",
+  "summary": "Play \"Mary Had a Little Lamb\" on a buzzer using PWM",
+  "difficulty": "Beginner",
+  "drawing": "buzzer",
+  "photo": null,
+  "description": "Play \"Mary Had a Little Lamb\" using PWM output to a buzzer",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Buzzer"
+  ],
+  "wiring": [
+   {
+    "from": "Buzzer, one side",
+    "to": "GP14"
+   },
+   {
+    "from": "Buzzer, other side",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": []
+ },
+ {
+  "number": "B21",
+  "id": "15a",
+  "title": "Read a Joystick",
+  "summary": "Print the x and y values from a joystick",
+  "difficulty": "Beginner",
+  "drawing": "joystick",
+  "photo": null,
+  "description": "Print the x-axis and y-axis values from a joystick",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Analog joystick module"
+  ],
+  "wiring": [
+   {
+    "from": "Joystick X",
+    "to": "GP26"
+   },
+   {
+    "from": "Joystick Y",
+    "to": "GP27"
+   }
+  ],
+  "notes": [
+   "The joystick's power connection is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B22",
+  "id": "21",
+  "title": "10-Segment LED Bar",
+  "summary": "Light a 10-segment LED bar display from low to high",
+  "difficulty": "Beginner",
+  "drawing": "bar",
+  "photo": null,
+  "description": "Light a 10-segment LED display from low to high\nWhen viewed from the top, with the part number on the right, the pins on the left are negative, then pings on the right are positive. Each negative pin is wired with a 220 or 330-ohm resistor to ground.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "10-segment LED bar display",
+   "10 resistors, 220 or 330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "Segment 1 positive pin",
+    "to": "GP16"
+   },
+   {
+    "from": "Segment 2 positive pin",
+    "to": "GP17"
+   },
+   {
+    "from": "Segment 3 positive pin",
+    "to": "GP18"
+   },
+   {
+    "from": "Segment 4 positive pin",
+    "to": "GP19"
+   },
+   {
+    "from": "Segment 5 positive pin",
+    "to": "GP20"
+   },
+   {
+    "from": "Segment 6 positive pin",
+    "to": "GP21"
+   },
+   {
+    "from": "Segment 7 positive pin",
+    "to": "GP22"
+   },
+   {
+    "from": "Segment 8 positive pin",
+    "to": "GP26"
+   },
+   {
+    "from": "Segment 9 positive pin",
+    "to": "GP27"
+   },
+   {
+    "from": "Segment 10 positive pin",
+    "to": "GP28"
+   },
+   {
+    "from": "Each negative pin",
+    "to": "GND, through its own resistor"
+   }
+  ],
+  "notes": [],
+  "libraries": []
+ },
+ {
+  "number": "I1",
+  "id": "3c",
+  "title": "Two-Button Binary Counter",
+  "summary": "Count 0-7 up/down with 2 buttons (IRQ + timer debounce), shown on 3 LEDs",
+  "difficulty": "Intermediate",
+  "drawing": "button",
+  "photo": null,
+  "description": "Use 2 buttons to count from 0 to 7\nOne to count up and one to count down\nShow the count in binary on 3 LEDs\nRespond to button press using IRQ\nUse timer for button debouncing",
+  "parts": [
+   "Raspberry Pi Pico",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm",
+   "2 pushbuttons"
+  ],
+  "wiring": [
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   },
+   {
+    "from": "Up button, one side",
+    "to": "GP12"
+   },
+   {
+    "from": "Up button, other side",
+    "to": "3V3"
+   },
+   {
+    "from": "Down button, one side",
+    "to": "GP13"
+   },
+   {
+    "from": "Down button, other side",
+    "to": "3V3"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I2",
+  "id": "4ab",
+  "title": "7-Segment Digit Display",
+  "summary": "Show digits 0-9 and back on a single-digit 7-segment display",
+  "difficulty": "Intermediate",
+  "drawing": "segment",
+  "photo": null,
+  "description": "Write a function that receives a digit from 0 to 9 and displays the digit on a single digit 7-segment display.\nCall the function with digits 0-9 once per second, then 8-1 once per second.\nRepeat forever.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Single-digit 7-segment display (common cathode)",
+   "7 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "Display segment a (through resistor)",
+    "to": "GP0"
+   },
+   {
+    "from": "Display segment b (through resistor)",
+    "to": "GP1"
+   },
+   {
+    "from": "Display segment c (through resistor)",
+    "to": "GP2"
+   },
+   {
+    "from": "Display segment d (through resistor)",
+    "to": "GP3"
+   },
+   {
+    "from": "Display segment e (through resistor)",
+    "to": "GP4"
+   },
+   {
+    "from": "Display segment f (through resistor)",
+    "to": "GP5"
+   },
+   {
+    "from": "Display segment g (through resistor)",
+    "to": "GP6"
+   },
+   {
+    "from": "Display common pin",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Use a common cathode display, so that turning a pin on lights its segment."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I3",
+  "id": "4c",
+  "title": "7-Segment Button Counter",
+  "summary": "Count 0-9 up/down with 2 pushbuttons on a 7-segment display (async)",
+  "difficulty": "Intermediate",
+  "drawing": "segment",
+  "photo": null,
+  "description": "Use 2 PBs for counting up and down (0-9)\nCount is shown on a 7-segment LED display\nUse an async task for stepping the count by one for each PB press",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Single-digit 7-segment display (common cathode)",
+   "7 resistors, 220-330 ohm",
+   "2 pushbuttons"
+  ],
+  "wiring": [
+   {
+    "from": "Display segment a (through resistor)",
+    "to": "GP0"
+   },
+   {
+    "from": "Display segment b (through resistor)",
+    "to": "GP1"
+   },
+   {
+    "from": "Display segment c (through resistor)",
+    "to": "GP2"
+   },
+   {
+    "from": "Display segment d (through resistor)",
+    "to": "GP3"
+   },
+   {
+    "from": "Display segment e (through resistor)",
+    "to": "GP4"
+   },
+   {
+    "from": "Display segment f (through resistor)",
+    "to": "GP5"
+   },
+   {
+    "from": "Display segment g (through resistor)",
+    "to": "GP6"
+   },
+   {
+    "from": "Display common pin",
+    "to": "GND"
+   },
+   {
+    "from": "Count down button, one side",
+    "to": "GP10"
+   },
+   {
+    "from": "Count down button, other side",
+    "to": "GND"
+   },
+   {
+    "from": "Count up button, one side",
+    "to": "GP15"
+   },
+   {
+    "from": "Count up button, other side",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Use a common cathode display, so that turning a pin on lights its segment."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I4",
+  "id": "5a",
+  "title": "Light Meter on an LCD",
+  "summary": "Show a photo resistor reading on a 1602 LCD once per second",
+  "difficulty": "Intermediate",
+  "drawing": "lcd",
+  "photo": null,
+  "description": "Use a 1602 LCD to display the reading from a photo resistor once per second",
+  "parts": [
+   "Raspberry Pi Pico",
+   "1602 LCD with I2C backpack",
+   "Photo resistor (LDR)",
+   "Resistor, 10K ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   },
+   {
+    "from": "Photo resistor, one side",
+    "to": "3V3"
+   },
+   {
+    "from": "Photo resistor, other side",
+    "to": "GP28"
+   },
+   {
+    "from": "10K resistor",
+    "to": "Between GP28 and GND"
+   }
+  ],
+  "notes": [
+   "This is the same photo resistor circuit as project I17."
+  ],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I5",
+  "id": "5b",
+  "title": "Scrolling LCD Message",
+  "summary": "Scroll a message across a 1602 LCD",
+  "difficulty": "Intermediate",
+  "drawing": "lcd",
+  "photo": null,
+  "description": "Scroll a message across a 1602 LCD module.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "1602 LCD with I2C backpack"
+  ],
+  "wiring": [
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I6",
+  "id": "5c",
+  "title": "Bouncing LCD Faces",
+  "summary": "Bounce custom happy and sad face characters across a 1602 LCD",
+  "difficulty": "Intermediate",
+  "drawing": "lcd",
+  "photo": null,
+  "description": "A custom face character bounces back and forth on the 1602 LCD\nShow a smiley face moving on line 1\nShow a sad face moving on line 2",
+  "parts": [
+   "Raspberry Pi Pico",
+   "1602 LCD with I2C backpack"
+  ],
+  "wiring": [
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I7",
+  "id": "5d",
+  "title": "LCD Marquee Messages",
+  "summary": "Scroll two long marquee messages continuously on a 1602 LCD",
+  "difficulty": "Intermediate",
+  "drawing": "lcd",
+  "photo": null,
+  "description": "Scroll long messages continuously across a 1602 LCD module. The top line loops a long message as a marquee (the end of the message is followed straight away by the start again), and the bottom line scrolls a second message at its own speed.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "1602 LCD with I2C backpack"
+  ],
+  "wiring": [
+   {
+    "from": "LCD SDA",
+    "to": "GP16"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP17"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "This project uses GP16 and GP17 for the LCD. Most of the other LCD projects use GP0 and GP1."
+  ],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I8",
+  "id": "5e",
+  "title": "Smooth LCD Progress Bar",
+  "summary": "Smooth progress bar on a 1602 LCD using 6 custom characters",
+  "difficulty": "Intermediate",
+  "drawing": "lcd",
+  "photo": null,
+  "description": "Create 6 custom characters that fill a cell with 0 to 5 vertical lines, filling from the left. The bottom line of a 1602 LCD shows all 6 characters. The top line uses them as a smooth progress bar that fills up and then empties, one pixel column at a time.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "1602 LCD with I2C backpack",
+   "A second I2C device (type not specified)"
+  ],
+  "wiring": [
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   },
+   {
+    "from": "Second I2C device SDA",
+    "to": "GP14"
+   },
+   {
+    "from": "Second I2C device SCL",
+    "to": "GP15"
+   }
+  ],
+  "notes": [
+   "The LCD uses GP0 and GP1. The original version of this project also expects a second I2C device on GP14 and GP15."
+  ],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I9",
+  "id": "5f",
+  "title": "Potentiometer Bar Graph",
+  "summary": "1602 LCD bar graph that follows a potentiometer",
+  "difficulty": "Intermediate",
+  "drawing": "pot",
+  "photo": null,
+  "description": "Create 6 custom characters that fill a cell with 0 to 5 vertical lines, filling from the left. The top line of a 1602 LCD uses them as a bar whose length follows a potentiometer, one pixel column at a time. The bottom line shows the number of lines lit and the percentage.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "1602 LCD with I2C backpack",
+   "Potentiometer"
+  ],
+  "wiring": [
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   },
+   {
+    "from": "Potentiometer middle pin",
+    "to": "GP26"
+   },
+   {
+    "from": "Potentiometer outer pins",
+    "to": "3V3 and GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I10",
+  "id": "6b",
+  "title": "Servo Position Control",
+  "summary": "Control the position of an SG90 servo with a potentiometer (PWM)",
+  "difficulty": "Intermediate",
+  "drawing": "servo",
+  "photo": null,
+  "description": "Use a potentiometer to control the position of a SG90 servo motor using pulse width modulation (PWM)",
+  "parts": [
+   "Raspberry Pi Pico",
+   "SG90 servo motor",
+   "Potentiometer"
+  ],
+  "wiring": [
+   {
+    "from": "Servo orange wire (PWM)",
+    "to": "GP16"
+   },
+   {
+    "from": "Servo red wire",
+    "to": "3V3"
+   },
+   {
+    "from": "Servo brown wire",
+    "to": "GND"
+   },
+   {
+    "from": "Potentiometer middle pin",
+    "to": "GP28"
+   },
+   {
+    "from": "Potentiometer outer pins",
+    "to": "3V3 and GND"
+   }
+  ],
+  "notes": [],
+  "libraries": []
+ },
+ {
+  "number": "I11",
+  "id": "7a",
+  "title": "DC Motor Speed Control",
+  "summary": "Control the speed of a DC motor with a potentiometer",
+  "difficulty": "Intermediate",
+  "drawing": "motor",
+  "photo": null,
+  "description": "Use a potentiometer to control the speed of a DC motor",
+  "parts": [
+   "Raspberry Pi Pico",
+   "DC motor",
+   "Motor driver (type not specified)",
+   "Potentiometer"
+  ],
+  "wiring": [
+   {
+    "from": "Motor driver control input",
+    "to": "GP4"
+   },
+   {
+    "from": "Potentiometer middle pin",
+    "to": "GP26"
+   },
+   {
+    "from": "Potentiometer outer pins",
+    "to": "3V3 and GND"
+   }
+  ],
+  "notes": [
+   "The motor driver and motor power supply is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin. Don't connect a motor directly to a GP pin."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I12",
+  "id": "7b",
+  "title": "Motor Speed with Indicator LEDs",
+  "summary": "DC motor speed control with blue/green/red LEDs showing slow/medium/fast",
+  "difficulty": "Intermediate",
+  "drawing": "motor",
+  "photo": null,
+  "description": "Use a potentiometer to control the speed of a DC motor\nTurn on a blue LED if the motor is going slowly\nTurn on a green LED if the motor is going medium speed\nTurn on a red LED if the motor is going quickly",
+  "parts": [
+   "Raspberry Pi Pico",
+   "DC motor",
+   "Motor driver (type not specified)",
+   "Potentiometer",
+   "Blue, green and red LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "Motor driver control input",
+    "to": "GP16"
+   },
+   {
+    "from": "Potentiometer middle pin",
+    "to": "GP28"
+   },
+   {
+    "from": "Potentiometer outer pins",
+    "to": "3V3 and GND"
+   },
+   {
+    "from": "Red LED long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "Green LED long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "Blue LED long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "The motor driver and motor power supply is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin. Don't connect a motor directly to a GP pin.",
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I13",
+  "id": "8b",
+  "title": "Light-Sensing Intrusion Alarm",
+  "summary": "Intrusion alarm using a photo resistor and a buzzer",
+  "difficulty": "Intermediate",
+  "drawing": "buzzer",
+  "photo": null,
+  "description": "Use a photo resistor to detect an intrusion\nUse a buzzer to alert the user of an intrusion",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Buzzer",
+   "Photo resistor (LDR)",
+   "Resistor, 10K ohm"
+  ],
+  "wiring": [
+   {
+    "from": "Buzzer, one side",
+    "to": "GP16"
+   },
+   {
+    "from": "Buzzer, other side",
+    "to": "GND"
+   },
+   {
+    "from": "Photo resistor, one side",
+    "to": "3V3"
+   },
+   {
+    "from": "Photo resistor, other side",
+    "to": "GP28"
+   },
+   {
+    "from": "10K resistor",
+    "to": "Between GP28 and GND"
+   }
+  ],
+  "notes": [
+   "This is the same photo resistor circuit as project I17."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I14",
+  "id": "9a",
+  "title": "Stepper Motor Speed and Direction",
+  "summary": "Control stepper motor speed and direction with a potentiometer",
+  "difficulty": "Intermediate",
+  "drawing": "stepper",
+  "photo": null,
+  "description": "Use a potentiometer to control a stepper motor\nVary the motor's speed and direction in proportion to the pot's value, centered at pot's mid-position",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Stepper motor",
+   "Stepper motor driver board",
+   "Potentiometer"
+  ],
+  "wiring": [
+   {
+    "from": "Driver IN1",
+    "to": "GP2"
+   },
+   {
+    "from": "Driver IN2",
+    "to": "GP3"
+   },
+   {
+    "from": "Driver IN3",
+    "to": "GP4"
+   },
+   {
+    "from": "Driver IN4",
+    "to": "GP5"
+   },
+   {
+    "from": "Potentiometer middle pin",
+    "to": "GP26"
+   },
+   {
+    "from": "Potentiometer outer pins",
+    "to": "3V3 and GND"
+   }
+  ],
+  "notes": [
+   "The driver board type and its motor power supply is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I15",
+  "id": "9b",
+  "title": "Stepper Motor Position Control",
+  "summary": "Move a stepper motor through 360 degrees following a potentiometer",
+  "difficulty": "Intermediate",
+  "drawing": "stepper",
+  "photo": null,
+  "description": "Use a potentiometer to move a stepper motor through 360 degrees, following the potentiometer's direction, CW or CCW",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Stepper motor",
+   "Stepper motor driver board",
+   "Potentiometer"
+  ],
+  "wiring": [
+   {
+    "from": "Driver IN1",
+    "to": "GP2"
+   },
+   {
+    "from": "Driver IN2",
+    "to": "GP3"
+   },
+   {
+    "from": "Driver IN3",
+    "to": "GP4"
+   },
+   {
+    "from": "Driver IN4",
+    "to": "GP5"
+   },
+   {
+    "from": "Potentiometer middle pin",
+    "to": "GP26"
+   },
+   {
+    "from": "Potentiometer outer pins",
+    "to": "3V3 and GND"
+   }
+  ],
+  "notes": [
+   "The driver board type and its motor power supply is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I16",
+  "id": "10",
+  "title": "Ultrasonic Distance Meter",
+  "summary": "Measure distance with an HC-SR04P ultrasonic sensor",
+  "difficulty": "Intermediate",
+  "drawing": "ultrasonic",
+  "photo": null,
+  "description": "This program interfaces with an HC-SR04P ultrasonic distance sensor\nIt continuously measures and displays the distance to objects in centimeters\n\nThe program uses the speed of sound (343 m/s) to calculate distance based on the time difference between sending and receiving the ultrasonic pulse. Measurements are taken every second and the results are printed to the console.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "HC-SR04P ultrasonic sensor",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "Sensor Trig",
+    "to": "GP3"
+   },
+   {
+    "from": "Sensor Echo",
+    "to": "GP2"
+   },
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "LED 1 lights below 3 cm, LED 2 from 3 to 40 cm, and LED 3 at 40 cm or more.",
+   "Put a 220-330 ohm resistor in series with each LED.",
+   "The sensor's power connection is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I17",
+  "id": "11b",
+  "title": "Light-Controlled Theremin",
+  "summary": "Light-controlled theremin: a photo resistor sets the buzzer tone",
+  "difficulty": "Intermediate",
+  "drawing": "buzzer",
+  "photo": null,
+  "description": "Use a photo resistor (LDR) to modulate the tone of a buzzer, creating a theremin",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Buzzer",
+   "Photo resistor (LDR)",
+   "Resistor, 10K ohm"
+  ],
+  "wiring": [
+   {
+    "from": "Buzzer, one side",
+    "to": "GP17"
+   },
+   {
+    "from": "Buzzer, other side",
+    "to": "GND"
+   },
+   {
+    "from": "Photo resistor, one side",
+    "to": "3V3"
+   },
+   {
+    "from": "Photo resistor, other side",
+    "to": "GP28"
+   },
+   {
+    "from": "10K resistor",
+    "to": "Between GP28 and GND"
+   }
+  ],
+  "notes": [],
+  "libraries": []
+ },
+ {
+  "number": "I18",
+  "id": "13a",
+  "title": "LED Matrix Message",
+  "summary": "Show a message on an 8x32 MAX7219 LED matrix",
+  "difficulty": "Intermediate",
+  "drawing": "matrix",
+  "photo": null,
+  "description": "Show a message on an 8x32 LED matrix with a max7219 controller",
+  "parts": [
+   "Raspberry Pi Pico",
+   "8x32 LED matrix with MAX7219 controller"
+  ],
+  "wiring": [
+   {
+    "from": "Matrix DIN",
+    "to": "GP19"
+   },
+   {
+    "from": "Matrix CS",
+    "to": "GP21"
+   },
+   {
+    "from": "Matrix CLK",
+    "to": "GP18"
+   },
+   {
+    "from": "Matrix VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Matrix GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "DIYables_MicroPython_LED_Matrix.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I19",
+  "id": "13b",
+  "title": "Scrolling LED Matrix Message",
+  "summary": "Scroll a message right to left on an 8x32 LED matrix",
+  "difficulty": "Intermediate",
+  "drawing": "matrix",
+  "photo": null,
+  "description": "Using an 8x32 LED matrix, show a message scrolling from right to left on the display",
+  "parts": [
+   "Raspberry Pi Pico",
+   "8x32 LED matrix with MAX7219 controller"
+  ],
+  "wiring": [
+   {
+    "from": "Matrix DIN",
+    "to": "GP19"
+   },
+   {
+    "from": "Matrix CS",
+    "to": "GP21"
+   },
+   {
+    "from": "Matrix CLK",
+    "to": "GP18"
+   },
+   {
+    "from": "Matrix VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Matrix GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "DIYables_MicroPython_LED_Matrix.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I20",
+  "id": "13c",
+  "title": "Moving Matrix Character",
+  "summary": "Move a custom character across an 8x32 LED matrix",
+  "difficulty": "Intermediate",
+  "drawing": "matrix",
+  "photo": null,
+  "description": "Using an 8x32 LED matrix, move a custom character from left to right across the display",
+  "parts": [
+   "Raspberry Pi Pico",
+   "8x32 LED matrix with MAX7219 controller"
+  ],
+  "wiring": [
+   {
+    "from": "Matrix DIN",
+    "to": "GP19"
+   },
+   {
+    "from": "Matrix CS",
+    "to": "GP21"
+   },
+   {
+    "from": "Matrix CLK",
+    "to": "GP18"
+   },
+   {
+    "from": "Matrix VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Matrix GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "DIYables_MicroPython_LED_Matrix.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I21",
+  "id": "13d",
+  "title": "Potentiometer Matrix Bar",
+  "summary": "Move a vertical bar on an 8x32 LED matrix with a potentiometer",
+  "difficulty": "Intermediate",
+  "drawing": "matrix",
+  "photo": null,
+  "description": "Using an 8x32 LED matrix, show a vertical pipe that moves left and right with the setting on a potentiometer",
+  "parts": [
+   "Raspberry Pi Pico",
+   "8x32 LED matrix with MAX7219 controller",
+   "Potentiometer"
+  ],
+  "wiring": [
+   {
+    "from": "Matrix DIN",
+    "to": "GP19"
+   },
+   {
+    "from": "Matrix CS",
+    "to": "GP21"
+   },
+   {
+    "from": "Matrix CLK",
+    "to": "GP18"
+   },
+   {
+    "from": "Matrix VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Matrix GND",
+    "to": "GND"
+   },
+   {
+    "from": "Potentiometer middle pin",
+    "to": "GP27"
+   },
+   {
+    "from": "Potentiometer outer pins",
+    "to": "3V3 and GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "DIYables_MicroPython_LED_Matrix.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I22",
+  "id": "14",
+  "title": "Motion Sensor Alarm",
+  "summary": "AM312 PIR sensor intrusion alarm with a buzzer",
+  "difficulty": "Intermediate",
+  "drawing": "pir",
+  "photo": null,
+  "description": "Use a AM312 PIR sensor as an intrusion alarm\nSound a buzzer for 5 seconds if the alarm is triggered\nNote: Currently this works on the Pi Pico W, but not the Pi Pico 2 W",
+  "parts": [
+   "Raspberry Pi Pico W",
+   "AM312 PIR motion sensor",
+   "Buzzer"
+  ],
+  "wiring": [
+   {
+    "from": "Sensor output",
+    "to": "GP2"
+   },
+   {
+    "from": "Buzzer, one side",
+    "to": "GP3"
+   },
+   {
+    "from": "Buzzer, other side",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "The sensor's power connection is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I23",
+  "id": "15b",
+  "title": "Joystick Servo Control",
+  "summary": "Control 2 servo motors with a joystick",
+  "difficulty": "Intermediate",
+  "drawing": "joystick",
+  "photo": null,
+  "description": "Control 2 servo motors using a joystick",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Analog joystick module",
+   "2 servo motors"
+  ],
+  "wiring": [
+   {
+    "from": "Joystick X",
+    "to": "GP26"
+   },
+   {
+    "from": "Joystick Y",
+    "to": "GP27"
+   },
+   {
+    "from": "X servo signal",
+    "to": "GP16"
+   },
+   {
+    "from": "Y servo signal",
+    "to": "GP17"
+   }
+  ],
+  "notes": [
+   "The joystick's power connection is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin.",
+   "The servos' power connection is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I24",
+  "id": "16a",
+  "title": "IR Remote Code Reader",
+  "summary": "Show the hex codes received from an IR remote control",
+  "difficulty": "Intermediate",
+  "drawing": "remote",
+  "photo": null,
+  "description": "Use an IR receiver to listen for codes from an IR remote control\nShow the code received in hex",
+  "parts": [
+   "Raspberry Pi Pico",
+   "VS1838B IR receiver",
+   "IR remote control"
+  ],
+  "wiring": [
+   {
+    "from": "IR receiver left pin (out)",
+    "to": "GP0"
+   },
+   {
+    "from": "IR receiver center pin",
+    "to": "GND"
+   },
+   {
+    "from": "IR receiver right pin (VCC)",
+    "to": "3V3"
+   }
+  ],
+  "notes": [
+   "The IR receiver pins are for a VS1838B, seen from the lens side."
+  ],
+  "libraries": [
+   {
+    "name": "ir_remote.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I25",
+  "id": "16b",
+  "title": "IR Remote Counter",
+  "summary": "Count 0-7 on 3 LEDs with the IR remote's up/down arrows",
+  "difficulty": "Intermediate",
+  "drawing": "remote",
+  "photo": null,
+  "description": "Use an IR receiver to listen for codes from an IR remote control\nShow the code received in hex\nUse the up and down arrow keys on the remote to count up and down from 0 to 7 on 3 LEDs",
+  "parts": [
+   "Raspberry Pi Pico",
+   "VS1838B IR receiver",
+   "IR remote control",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "IR receiver left pin (out)",
+    "to": "GP0"
+   },
+   {
+    "from": "IR receiver center pin",
+    "to": "GND"
+   },
+   {
+    "from": "IR receiver right pin (VCC)",
+    "to": "3V3"
+   },
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "The IR receiver pins are for a VS1838B, seen from the lens side.",
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": [
+   {
+    "name": "ir_remote.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I26",
+  "id": "16c",
+  "title": "IR Remote LED Rotation",
+  "summary": "Rotate the LEDs left or right with the IR remote's arrows",
+  "difficulty": "Intermediate",
+  "drawing": "remote",
+  "photo": null,
+  "description": "Use an IR receiver to listen for codes from an IR remote control\nShow the code received in hex\nUse the left or right arrow buttons on the remote to rotate the LEDs left or right\nUse the OK button to exit",
+  "parts": [
+   "Raspberry Pi Pico",
+   "VS1838B IR receiver",
+   "IR remote control",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "IR receiver left pin (out)",
+    "to": "GP0"
+   },
+   {
+    "from": "IR receiver center pin",
+    "to": "GND"
+   },
+   {
+    "from": "IR receiver right pin (VCC)",
+    "to": "3V3"
+   },
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "The IR receiver pins are for a VS1838B, seen from the lens side.",
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": [
+   {
+    "name": "ir_remote.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I27",
+  "id": "16d",
+  "title": "IR Remote LED Dimmer",
+  "summary": "Make the LEDs brighter or dimmer with the IR remote's arrows",
+  "difficulty": "Intermediate",
+  "drawing": "remote",
+  "photo": null,
+  "description": "Use an IR receiver to listen for codes from an IR remote control\nShow the code received in hex\nUse the up and down arrow keys on the remote to make the LEDs brighter and dimmer\nUse the OK button on the remote to exit",
+  "parts": [
+   "Raspberry Pi Pico",
+   "VS1838B IR receiver",
+   "IR remote control",
+   "3 LEDs",
+   "3 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "IR receiver left pin (out)",
+    "to": "GP0"
+   },
+   {
+    "from": "IR receiver center pin",
+    "to": "GND"
+   },
+   {
+    "from": "IR receiver right pin (VCC)",
+    "to": "3V3"
+   },
+   {
+    "from": "LED 1 long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED 2 long leg (through resistor)",
+    "to": "GP19"
+   },
+   {
+    "from": "LED 3 long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "The IR receiver pins are for a VS1838B, seen from the lens side.",
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": [
+   {
+    "name": "ir_remote.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I28",
+  "id": "18a",
+  "title": "Move a Pixel by Remote",
+  "summary": "Move a pixel around an 8x32 LED matrix with an IR remote",
+  "difficulty": "Intermediate",
+  "drawing": "remote",
+  "photo": null,
+  "description": "Using an 8x32 LED matrix and an IR sensor, move a pixel around the matrix using the arrow keys on an IR remote control",
+  "parts": [
+   "Raspberry Pi Pico",
+   "8x32 LED matrix with MAX7219 controller",
+   "VS1838B IR receiver",
+   "IR remote control"
+  ],
+  "wiring": [
+   {
+    "from": "Matrix DIN",
+    "to": "GP19"
+   },
+   {
+    "from": "Matrix CS",
+    "to": "GP21"
+   },
+   {
+    "from": "Matrix CLK",
+    "to": "GP18"
+   },
+   {
+    "from": "Matrix VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Matrix GND",
+    "to": "GND"
+   },
+   {
+    "from": "IR receiver left pin (out)",
+    "to": "GP0"
+   },
+   {
+    "from": "IR receiver center pin",
+    "to": "GND"
+   },
+   {
+    "from": "IR receiver right pin (VCC)",
+    "to": "3V3"
+   }
+  ],
+  "notes": [
+   "The IR receiver pins are for a VS1838B, seen from the lens side."
+  ],
+  "libraries": [
+   {
+    "name": "ir_remote.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "max7219.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I29",
+  "id": "18b",
+  "title": "Move a Pixel by Joystick",
+  "summary": "Move a pixel around an 8x32 LED matrix with a joystick",
+  "difficulty": "Intermediate",
+  "drawing": "joystick",
+  "photo": null,
+  "description": "Move a pixel around an 8x32 LED matrix using a joystick",
+  "parts": [
+   "Raspberry Pi Pico",
+   "8x32 LED matrix with MAX7219 controller",
+   "Analog joystick module"
+  ],
+  "wiring": [
+   {
+    "from": "Matrix DIN",
+    "to": "GP19"
+   },
+   {
+    "from": "Matrix CS",
+    "to": "GP21"
+   },
+   {
+    "from": "Matrix CLK",
+    "to": "GP18"
+   },
+   {
+    "from": "Matrix VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Matrix GND",
+    "to": "GND"
+   },
+   {
+    "from": "Joystick X",
+    "to": "GP26"
+   },
+   {
+    "from": "Joystick Y",
+    "to": "GP27"
+   },
+   {
+    "from": "Joystick switch",
+    "to": "GP28"
+   }
+  ],
+  "notes": [
+   "The joystick's power connection is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin."
+  ],
+  "libraries": [
+   {
+    "name": "max7219.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I30",
+  "id": "19a",
+  "title": "Twinkling Light Pattern",
+  "summary": "Twinkling random LED pattern on an 8x32 LED matrix",
+  "difficulty": "Intermediate",
+  "drawing": "matrix",
+  "photo": null,
+  "description": "Random LED Blink Program for 32x8 LED Matrix using MAX7219\nCreates a twinkling light pattern on the display",
+  "parts": [
+   "Raspberry Pi Pico",
+   "8x32 LED matrix with MAX7219 controller"
+  ],
+  "wiring": [
+   {
+    "from": "Matrix DIN",
+    "to": "GP19"
+   },
+   {
+    "from": "Matrix CS",
+    "to": "GP21"
+   },
+   {
+    "from": "Matrix CLK",
+    "to": "GP18"
+   },
+   {
+    "from": "Matrix VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Matrix GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "max7219.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I31",
+  "id": "19b",
+  "title": "Random Blink Patterns",
+  "summary": "Random blinking patterns across an 8x32 LED matrix",
+  "difficulty": "Intermediate",
+  "drawing": "matrix",
+  "photo": null,
+  "description": "Random LED Blink Program for 32x8 LED Matrix using MAX7219\nCreates random blinking patterns across the entire display",
+  "parts": [
+   "Raspberry Pi Pico",
+   "8x32 LED matrix with MAX7219 controller"
+  ],
+  "wiring": [
+   {
+    "from": "Matrix DIN",
+    "to": "GP19"
+   },
+   {
+    "from": "Matrix CS",
+    "to": "GP21"
+   },
+   {
+    "from": "Matrix CLK",
+    "to": "GP18"
+   },
+   {
+    "from": "Matrix VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Matrix GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "max7219.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I32",
+  "id": "22",
+  "title": "Joystick 7-Segment Control",
+  "summary": "Light 7-segment display segments based on joystick position",
+  "difficulty": "Intermediate",
+  "drawing": "segment",
+  "photo": null,
+  "description": "Light different segments on the 7-segment display based on the position of the joystick",
+  "parts": [
+   "Raspberry Pi Pico",
+   "Single-digit 7-segment display",
+   "8 resistors, 220-330 ohm",
+   "Analog joystick module"
+  ],
+  "wiring": [
+   {
+    "from": "Display segment a (through resistor)",
+    "to": "GP0"
+   },
+   {
+    "from": "Display segment b (through resistor)",
+    "to": "GP1"
+   },
+   {
+    "from": "Display segment c (through resistor)",
+    "to": "GP2"
+   },
+   {
+    "from": "Display segment d (through resistor)",
+    "to": "GP3"
+   },
+   {
+    "from": "Display segment e (through resistor)",
+    "to": "GP4"
+   },
+   {
+    "from": "Display segment f (through resistor)",
+    "to": "GP5"
+   },
+   {
+    "from": "Display segment g (through resistor)",
+    "to": "GP6"
+   },
+   {
+    "from": "Display decimal point (through resistor)",
+    "to": "GP7"
+   },
+   {
+    "from": "Display common pin",
+    "to": "See note"
+   },
+   {
+    "from": "Joystick X",
+    "to": "GP26"
+   },
+   {
+    "from": "Joystick Y",
+    "to": "GP27"
+   },
+   {
+    "from": "Joystick switch",
+    "to": "GP16"
+   }
+  ],
+  "notes": [
+   "The display type (common cathode or common anode) is not specified.",
+   "The joystick's power connection is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "I33",
+  "id": "25a",
+  "title": "Time-of-Flight Distance Meter",
+  "summary": "Show the distance in inches from a VL53L1X (TOF400C) time-of-flight sensor on a 1602 LCD",
+  "difficulty": "Intermediate",
+  "drawing": "tof",
+  "photo": null,
+  "description": "VL53L1X (TOF400C) time-of-flight distance sensor with 1602 LCD\n\nScans the I2C bus, starts the sensor, and shows the distance in inches (one decimal place) in the shell and on the LCD. Point it at a wall or your hand (about 1.5 in - 13 ft).",
+  "parts": [
+   "Raspberry Pi Pico",
+   "VL53L1X (TOF400C) distance sensor",
+   "1602 LCD with I2C backpack"
+  ],
+  "wiring": [
+   {
+    "from": "Sensor SDA",
+    "to": "GP14"
+   },
+   {
+    "from": "Sensor SCL",
+    "to": "GP15"
+   },
+   {
+    "from": "Sensor VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Sensor GND",
+    "to": "GND"
+   },
+   {
+    "from": "Sensor XSHUT and GPIO1",
+    "to": "Not connected"
+   },
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "vl53l1x.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I34",
+  "id": "25b",
+  "title": "Distance Progress Bar",
+  "summary": "VL53L1X distance as a 0-80 inch progress bar on the top line of a 1602 LCD",
+  "difficulty": "Intermediate",
+  "drawing": "tof",
+  "photo": null,
+  "description": "VL53L1X (TOF400C) distance progress bar on a 1602 LCD\n\nBased on project I33 (distance in inches) and project I8 (smooth progress bar). The top line of the LCD shows the distance as a progress bar from 0 to 80 inches. The bar has 16 cells x 5 pixel columns = 80 columns, so each pixel column is 1 inch. Anything farther than 80 inches shows a full bar. The bottom line shows the distance in inches (one decimal place).",
+  "parts": [
+   "Raspberry Pi Pico",
+   "VL53L1X (TOF400C) distance sensor",
+   "1602 LCD with I2C backpack"
+  ],
+  "wiring": [
+   {
+    "from": "Sensor SDA",
+    "to": "GP14"
+   },
+   {
+    "from": "Sensor SCL",
+    "to": "GP15"
+   },
+   {
+    "from": "Sensor VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Sensor GND",
+    "to": "GND"
+   },
+   {
+    "from": "Sensor XSHUT and GPIO1",
+    "to": "Not connected"
+   },
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "vl53l1x.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "I35",
+  "id": "25c",
+  "title": "Distance Bar with Zone LEDs",
+  "summary": "Project I34 plus red/yellow/green LEDs (GP18/17/16) for <4, 4-12 and >12 inch distance zones",
+  "difficulty": "Intermediate",
+  "drawing": "tof",
+  "photo": null,
+  "description": "VL53L1X (TOF400C) distance progress bar and zone LEDs\n\nBased on project I34. Adds 3 LEDs that show the distance zone:\n  RED - closer than 4 inches\n  YELLOW - 4 to 12 inches\n  GREEN - farther than 12 inches\n\nAll LEDs are off when the sensor can't get a good reading.\n\nThe top line of the LCD shows the distance as a progress bar from 0 to 80 inches. The bar has 16 cells x 5 pixel columns = 80 columns, so each pixel column is 1 inch. Anything farther than 80 inches shows a full bar. The bottom line shows the distance in inches (one decimal place).",
+  "parts": [
+   "Raspberry Pi Pico",
+   "VL53L1X (TOF400C) distance sensor",
+   "1602 LCD with I2C backpack",
+   "Red, yellow and green LEDs",
+   "3 resistors, 220 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "Sensor SDA",
+    "to": "GP14"
+   },
+   {
+    "from": "Sensor SCL",
+    "to": "GP15"
+   },
+   {
+    "from": "Sensor VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Sensor GND",
+    "to": "GND"
+   },
+   {
+    "from": "Sensor XSHUT and GPIO1",
+    "to": "Not connected"
+   },
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   },
+   {
+    "from": "Red LED long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "Yellow LED long leg (through resistor)",
+    "to": "GP17"
+   },
+   {
+    "from": "Green LED long leg (through resistor)",
+    "to": "GP16"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "vl53l1x.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "A1",
+  "id": "5g",
+  "title": "Sound Loudness Meter",
+  "summary": "Sound loudness meter (dB bar graph) with a MAX4466 microphone and 1602 LCD",
+  "difficulty": "Advanced",
+  "drawing": "mic",
+  "photo": null,
+  "description": "Sound loudness meter with a MAX4466 microphone and a 1602 LCD. Based on project I9, but the bar follows the loudness of the sound instead of a potentiometer. The top line is a bar graph, one pixel column at a time (80 steps). The bottom line shows the loudness and the highest recent loudness (the peak), in decibels (dB) above the background noise of the room.\n\nHow it works:\n  - At startup it listens for 1 second to measure the background noise (stay quiet). That level is 0 dB, an empty bar.\n  - It then repeatedly records a short burst of sound (20 ms) and finds how far the signal swings from its resting level.\n  - Loudness is shown in decibels, because our ears hear loudness that way: every 6 dB means the sound wave is twice as big.\n  - The bar jumps up quickly but falls slowly, so short sounds like a clap can still be seen.\n\nTip: set the gain pot on the MAX4466 with project A11 first.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "1602 LCD with I2C backpack",
+   "MAX4466 microphone module"
+  ],
+  "wiring": [
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   },
+   {
+    "from": "Microphone OUT",
+    "to": "GP26"
+   },
+   {
+    "from": "Microphone VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Microphone GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "A2",
+  "id": "5h",
+  "title": "Digital Microphone Loudness Meter",
+  "summary": "Sound loudness meter like project A1, using a ZTS6631 I2S digital microphone",
+  "difficulty": "Advanced",
+  "drawing": "mic",
+  "photo": null,
+  "description": "Sound loudness meter with a ZTS6631 I2S digital microphone and a 1602 LCD. Based on project A1 (MAX4466 analog mic), but the microphone sends its sound as numbers over I2S instead of a voltage for the ADC to read. The top line is a bar graph, one pixel column at a time (80 steps). The bottom line shows the loudness and the highest recent loudness (the peak), in decibels (dB) above the background noise of the room.\n\nHow it works:\n  - The ZTS6631 has its own analog-to-digital converter inside. The Pico sends it a bit clock (BCLK) and a word clock (LRC), and the mic sends back one 24-bit number per sample on its DATA pin. This is called I2S.\n  - At startup it listens for 1 second to measure the background noise (stay quiet). That level is 0 dB, an empty bar.\n  - It then repeatedly records a short burst of sound (20 ms) and finds how far the signal swings from its resting level.\n  - Loudness is shown in decibels, because our ears hear loudness that way: every 6 dB means the sound wave is twice as big.\n  - The bar jumps up quickly but falls slowly, so short sounds like a clap can still be seen.\n\nThe microphone has no gain pot: its sensitivity is fixed. The mic on the module is wired for the I2S left channel.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "1602 LCD with I2C backpack",
+   "ZTS6631 I2S microphone module"
+  ],
+  "wiring": [
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   },
+   {
+    "from": "Microphone BCLK",
+    "to": "GP10"
+   },
+   {
+    "from": "Microphone LRC",
+    "to": "GP11"
+   },
+   {
+    "from": "Microphone DATA",
+    "to": "GP12"
+   },
+   {
+    "from": "Microphone 5V",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "Microphone GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "The microphone module has its own 5V to 3.3V regulator, so power it from VBUS (5V). Its signals are 3.3V, which is safe for the Pico.",
+   "Check the labels printed on the module, not the wire colors."
+  ],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "A3",
+  "id": "12",
+  "title": "Internet Clock",
+  "summary": "Get the time from NTP and show the time and date on a 1602 LCD",
+  "difficulty": "Advanced",
+  "drawing": "wifi",
+  "photo": null,
+  "description": "Get the time using the NTP Internet service\nUpdate the time and date once per second on the 1602 LCD",
+  "parts": [
+   "Raspberry Pi Pico W or Pico 2 W",
+   "1602 LCD with I2C backpack"
+  ],
+  "wiring": [
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Your program needs the name and password of your Wi-Fi network."
+  ],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "A4",
+  "id": "12b",
+  "title": "Local Weather Display",
+  "summary": "Look up the local weather by zip code and show it on a 1602 LCD",
+  "difficulty": "Advanced",
+  "drawing": "wifi",
+  "photo": null,
+  "description": "Prompt for a US zip code (saved to a file on the Pico for next time) and look up its latitude and longitude\nGet the local weather from the Internet (Open-Meteo, no API key needed)\nDisplay the current temperature and humidity on the 1602 LCD\nRefresh the weather every 10 minutes",
+  "parts": [
+   "Raspberry Pi Pico W or Pico 2 W",
+   "1602 LCD with I2C backpack"
+  ],
+  "wiring": [
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Your program needs the name and password of your Wi-Fi network."
+  ],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "A5",
+  "id": "17a",
+  "title": "Oval Track Race",
+  "summary": "Two cars race around an oval track on an 8x32 LED matrix",
+  "difficulty": "Advanced",
+  "drawing": "matrix",
+  "photo": null,
+  "description": "Using an 8x32 LED matrix to create an oval track with 2 lanes\nMove a car around each lane",
+  "parts": [
+   "Raspberry Pi Pico",
+   "8x32 LED matrix with MAX7219 controller"
+  ],
+  "wiring": [
+   {
+    "from": "Matrix DIN",
+    "to": "GP3"
+   },
+   {
+    "from": "Matrix CS",
+    "to": "GP5"
+   },
+   {
+    "from": "Matrix CLK",
+    "to": "GP2"
+   },
+   {
+    "from": "Matrix VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Matrix GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "These pins are different from the other LED matrix projects."
+  ],
+  "libraries": [
+   {
+    "name": "max7219.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "A6",
+  "id": "17b",
+  "title": "Oval Track Race with Asyncio",
+  "summary": "Two-lane oval track on an 8x32 LED matrix using asyncio",
+  "difficulty": "Advanced",
+  "drawing": "matrix",
+  "photo": null,
+  "description": "Using an 8x32 LED matrix to create an oval track with 2 lanes. asyncio lets each lane animate with its own delay.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "8x32 LED matrix with MAX7219 controller"
+  ],
+  "wiring": [
+   {
+    "from": "Matrix DIN",
+    "to": "GP3"
+   },
+   {
+    "from": "Matrix CS",
+    "to": "GP5"
+   },
+   {
+    "from": "Matrix CLK",
+    "to": "GP2"
+   },
+   {
+    "from": "Matrix VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Matrix GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "These pins are different from the other LED matrix projects."
+  ],
+  "libraries": [
+   {
+    "name": "max7219.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "A7",
+  "id": "20a",
+  "title": "Voltage Reading Web Server",
+  "summary": "Pico W web server showing an ADC voltage reading",
+  "difficulty": "Advanced",
+  "drawing": "wifi",
+  "photo": null,
+  "description": "Turn a Pico W into a small web server that shows a voltage reading.\n\nThe program connects to Wi-Fi and prints its IP address. Open that address on port 8080 in a browser to see the voltage on GP26 (ADC0). The page refreshes every second.\n\nThe onboard LED turns on when Wi-Fi connects, and toggles each time the page is served.",
+  "parts": [
+   "Raspberry Pi Pico W or Pico 2 W",
+   "Voltage source, 0-3.3V (for example, a potentiometer)"
+  ],
+  "wiring": [
+   {
+    "from": "Voltage source",
+    "to": "GP26"
+   },
+   {
+    "from": "Voltage source ground",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Never put more than 3.3V on GP26.",
+   "Your program needs the name and password of your Wi-Fi network."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "A8",
+  "id": "20b",
+  "title": "Voltage Monitor with JSON API",
+  "summary": "Pico W ADC monitor web page and JSON API using Microdot",
+  "difficulty": "Advanced",
+  "drawing": "wifi",
+  "photo": null,
+  "description": "Use the Microdot web framework to show a voltage reading on a web page and share it as data.\n\nThe program connects to Wi-Fi and prints its address. The main page shows the raw reading and the voltage on GP26 (ADC0), and refreshes every 2 seconds.\n\nThe address /api/adc returns the raw value, voltage and a timestamp as JSON, so other programs can read them.",
+  "parts": [
+   "Raspberry Pi Pico W or Pico 2 W",
+   "Voltage source, 0-3.3V (for example, a potentiometer)"
+  ],
+  "wiring": [
+   {
+    "from": "Voltage source",
+    "to": "GP26"
+   },
+   {
+    "from": "Voltage source ground",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Never put more than 3.3V on GP26.",
+   "Your program needs the name and password of your Wi-Fi network."
+  ],
+  "libraries": [
+   {
+    "name": "microdot",
+    "note": "Install the Microdot package on the Pico"
+   },
+   {
+    "name": "mm_wlan.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "A9",
+  "id": "23a",
+  "title": "Voice Command Recognition",
+  "summary": "Voice command recognition (on/off/blue/green) with a MAX4466 microphone",
+  "difficulty": "Advanced",
+  "drawing": "mic",
+  "photo": null,
+  "description": "Simple voice command recognition with a MAX4466 microphone. The Pico can't understand speech in general, so it learns YOUR voice:\n  1. At startup, it measures the background noise (stay quiet).\n  2. It asks you to say each command word a few times (training). The training is saved to a file on the Pico, so next time it loads the file instead of asking again.\n  3. It then listens, compares each word you say against the recordings using Dynamic Time Warping (DTW), and shows the closest match on the 1602 LCD and in the console.\n\nCommands: on / off / blue / green\n\nTips:\n  - Run project A11 first and listen to a recording to set the gain pot on the MAX4466: loud and clear, but not distorted.\n  - Adjust the small gain pot on the back of the MAX4466 so that speaking about 30 cm away gives a clear signal without clipping.\n  - Say each word the same way during training and when using it.\n  - A quiet room helps a lot.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "MAX4466 microphone module",
+   "1602 LCD with I2C backpack"
+  ],
+  "wiring": [
+   {
+    "from": "Microphone OUT",
+    "to": "GP26"
+   },
+   {
+    "from": "Microphone VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Microphone GND",
+    "to": "GND"
+   },
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "A10",
+  "id": "23b",
+  "title": "Voice-Controlled LEDs",
+  "summary": "Voice-controlled green (GP14) and blue (GP15) LEDs: say GREEN/BLUE, then ON/OFF",
+  "difficulty": "Advanced",
+  "drawing": "mic",
+  "photo": null,
+  "description": "Voice-controlled LEDs with a MAX4466 microphone (based on project A9). The Pico learns YOUR voice for the words on / off / blue / green, then you control two LEDs with two spoken commands:\n  1. The LCD asks \"Say GREEN/BLUE\" - say which LED.\n  2. The LCD asks \"Say ON/OFF\" - say what to do with it. The named LED is then switched on or off.\n\nEvery word you say is compared against all four trained words. If the closest one doesn't fit the current step (e.g. you say GREEN when it asks for ON/OFF), the LCD tells you and asks again. If a word isn't recognized at all, the LCD shows \"Didn't get that\" and asks again. If two words match almost equally well (e.g. GREEN and BLUE), it shows \"Not sure\" and asks again rather than guessing.\n\nHow it works:\n  1. At startup, it measures the background noise (stay quiet).\n  2. It asks you to say each command word a few times (training). The training is saved to a file on the Pico, so next time it loads the file instead of asking again. It uses the same file as project A9, so training done there is reused here.\n  3. It then listens, compares each word you say against the recordings using Dynamic Time Warping (DTW), and picks the closest match.\n\nTips:\n  - Run project A11 first and listen to a recording to set the gain pot on the MAX4466: loud and clear, but not distorted.\n  - Say each word the same way during training and when using it.\n  - A quiet room helps a lot.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "MAX4466 microphone module",
+   "1602 LCD with I2C backpack",
+   "Green LED",
+   "Blue LED",
+   "2 resistors, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "Microphone OUT",
+    "to": "GP26"
+   },
+   {
+    "from": "Microphone VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Microphone GND",
+    "to": "GND"
+   },
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   },
+   {
+    "from": "Green LED long leg (through resistor)",
+    "to": "GP14"
+   },
+   {
+    "from": "Blue LED long leg (through resistor)",
+    "to": "GP15"
+   },
+   {
+    "from": "LED short legs",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ },
+ {
+  "number": "A11",
+  "id": "24",
+  "title": "Voice Recorder",
+  "summary": "10-second voice recorder that saves WAV files, using a MAX4466 microphone",
+  "difficulty": "Advanced",
+  "drawing": "mic",
+  "photo": null,
+  "description": "Voice message recorder with a MAX4466 microphone and a 1602 LCD.\n  1. The LCD asks you to get ready to say a short message.\n  2. It counts down 3-2-1, then records 10 seconds of sound. The Pico's on-board LED is lit while it is recording.\n  3. The recording is saved on the Pico as a WAV file (rec01.wav, rec02.wav, ...) so earlier recordings are not overwritten.\n\nTo play a recording, copy it to your computer (in Thonny: View > Files, right-click the file on the Raspberry Pi Pico side, choose \"Download\") and open it with any media player.\n\nSound format: 8000 samples per second, 8 bits, mono. That is 8000 bytes per second, so 10 seconds is about 80 KB. The whole clip is recorded into memory first, then written to the file, because writing to the Pico's flash while recording would cause gaps.\n\nTips:\n  - If the recording is too quiet, turn up the gain pot on the back of the MAX4466. If it sounds distorted, or the console says many samples were clipped, turn it down.\n  - Speak about 30 cm from the microphone.",
+  "parts": [
+   "Raspberry Pi Pico",
+   "MAX4466 microphone module",
+   "1602 LCD with I2C backpack"
+  ],
+  "wiring": [
+   {
+    "from": "Microphone OUT",
+    "to": "GP26"
+   },
+   {
+    "from": "Microphone VCC",
+    "to": "3V3"
+   },
+   {
+    "from": "Microphone GND",
+    "to": "GND"
+   },
+   {
+    "from": "LCD SDA",
+    "to": "GP0"
+   },
+   {
+    "from": "LCD SCL",
+    "to": "GP1"
+   },
+   {
+    "from": "LCD VCC",
+    "to": "VBUS (5V)"
+   },
+   {
+    "from": "LCD GND",
+    "to": "GND"
+   }
+  ],
+  "notes": [],
+  "libraries": [
+   {
+    "name": "pico_i2c_lcd.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   },
+   {
+    "name": "lcd_api.py",
+    "note": "Copy this file to the Pico",
+    "download": true
+   }
+  ]
+ }
+]
