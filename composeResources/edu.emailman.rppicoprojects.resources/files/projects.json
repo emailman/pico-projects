@@ -19,6 +19,35 @@
  },
  {
   "number": "B2",
+  "id": "1a-timer",
+  "title": "Blink with a Timer",
+  "summary": "Use a software timer to blink an LED twice per second",
+  "difficulty": "Beginner",
+  "drawing": "led",
+  "photo": null,
+  "description": "Use a software timer to blink an LED twice per second\nStop the timer and turn off the LED if CTRL-C is pressed",
+  "parts": [
+   "Raspberry Pi Pico",
+   "LED",
+   "Resistor, 220-330 ohm"
+  ],
+  "wiring": [
+   {
+    "from": "LED long leg (through resistor)",
+    "to": "GP18"
+   },
+   {
+    "from": "LED short leg",
+    "to": "GND"
+   }
+  ],
+  "notes": [
+   "Put a 220-330 ohm resistor in series with each LED."
+  ],
+  "libraries": []
+ },
+ {
+  "number": "B3",
   "id": "1a-1",
   "title": "Blink Two LEDs Together",
   "summary": "Blink the LEDs on GP14 and GP15 once per second",
@@ -42,35 +71,6 @@
    },
    {
     "from": "LED short legs",
-    "to": "GND"
-   }
-  ],
-  "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
-  ],
-  "libraries": []
- },
- {
-  "number": "B3",
-  "id": "1a-timer",
-  "title": "Blink with a Timer",
-  "summary": "Use a software timer to blink an LED twice per second",
-  "difficulty": "Beginner",
-  "drawing": "led",
-  "photo": null,
-  "description": "Use a software timer to blink an LED twice per second\nStop the timer and turn off the LED if CTRL-C is pressed",
-  "parts": [
-   "Raspberry Pi Pico",
-   "LED",
-   "Resistor, 220-330 ohm"
-  ],
-  "wiring": [
-   {
-    "from": "LED long leg (through resistor)",
-    "to": "GP18"
-   },
-   {
-    "from": "LED short leg",
     "to": "GND"
    }
   ],
