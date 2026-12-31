@@ -239,7 +239,7 @@
  {
   "number": "B8",
   "id": "2a",
-  "title": "Turn 3 LEDs On and Off in Order",
+  "title": "Turn 4 LEDs On and Off in Order",
   "summary": "Turn 4 LEDs on in order, then off in order",
   "difficulty": "Beginner",
   "drawing": "leds",
@@ -247,8 +247,8 @@
   "description": "Turn on the LEDs in order (1-4)\nTurn off the LEDs in order (1-4)",
   "parts": [
    "Raspberry Pi Pico",
-   "3 LEDs",
-   "3 resistors, 220-330 ohm"
+   "4 LEDs",
+   "4 resistors, 220-330 ohm"
   ],
   "wiring": [
    {
@@ -262,6 +262,10 @@
    {
     "from": "LED 3 long leg (through resistor)",
     "to": "GP20"
+   },
+   {
+    "from": "LED 4 long leg (through resistor)",
+    "to": "GP21"
    },
    {
     "from": "LED short legs",
@@ -276,7 +280,7 @@
  {
   "number": "B9",
   "id": "2b",
-  "title": "Turn 3 LEDs on, then turn them off in reverse",
+  "title": "Turn 4 LEDs on, then turn them off in reverse",
   "summary": "Turn 4 LEDs on in order, then off in reverse order",
   "difficulty": "Beginner",
   "drawing": "leds",
@@ -284,8 +288,8 @@
   "description": "Turn on the LEDs in order (1-4)\nTurn off the LEDs in reverse order (4-1)",
   "parts": [
    "Raspberry Pi Pico",
-   "3 LEDs",
-   "3 resistors, 220-330 ohm"
+   "4 LEDs",
+   "4 resistors, 220-330 ohm"
   ],
   "wiring": [
    {
@@ -299,6 +303,10 @@
    {
     "from": "LED 3 long leg (through resistor)",
     "to": "GP20"
+   },
+   {
+    "from": "LED 4 long leg (through resistor)",
+    "to": "GP21"
    },
    {
     "from": "LED short legs",
@@ -321,8 +329,8 @@
   "description": "Blink each LED in order (1-4)\nBlink each LED in reverse order (4-1)",
   "parts": [
    "Raspberry Pi Pico",
-   "3 LEDs",
-   "3 resistors, 220-330 ohm"
+   "4 LEDs",
+   "4 resistors, 220-330 ohm"
   ],
   "wiring": [
    {
@@ -338,13 +346,16 @@
     "to": "GP20"
    },
    {
+    "from": "LED 4 long leg (through resistor)",
+    "to": "GP21"
+   },
+   {
     "from": "LED short legs",
     "to": "GND"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED.",
-   "The description mentions 4 LEDs, but this wiring uses 3."
+   "Put a 220-330 ohm resistor in series with each LED."
   ],
   "libraries": []
  },
@@ -359,8 +370,8 @@
   "description": "Circulate each LED in order (1-4) forever",
   "parts": [
    "Raspberry Pi Pico",
-   "3 LEDs",
-   "3 resistors, 220-330 ohm"
+   "4 LEDs",
+   "4 resistors, 220-330 ohm"
   ],
   "wiring": [
    {
@@ -374,6 +385,10 @@
    {
     "from": "LED 3 long leg (through resistor)",
     "to": "GP20"
+   },
+   {
+    "from": "LED 4 long leg (through resistor)",
+    "to": "GP21"
    },
    {
     "from": "LED short legs",
@@ -396,8 +411,8 @@
   "description": "Circulate each LED in reverse order (4-1) forever",
   "parts": [
    "Raspberry Pi Pico",
-   "3 LEDs",
-   "3 resistors, 220-330 ohm"
+   "4 LEDs",
+   "4 resistors, 220-330 ohm"
   ],
   "wiring": [
    {
@@ -411,6 +426,10 @@
    {
     "from": "LED 3 long leg (through resistor)",
     "to": "GP20"
+   },
+   {
+    "from": "LED 4 long leg (through resistor)",
+    "to": "GP21"
    },
    {
     "from": "LED short legs",
@@ -433,8 +452,8 @@
   "description": "Circulate each LED in order (1-4) if a PB is pressed",
   "parts": [
    "Raspberry Pi Pico",
-   "3 LEDs",
-   "3 resistors, 220-330 ohm",
+   "4 LEDs",
+   "4 resistors, 220-330 ohm",
    "Pushbutton"
   ],
   "wiring": [
@@ -449,6 +468,10 @@
    {
     "from": "LED 3 long leg (through resistor)",
     "to": "GP20"
+   },
+   {
+    "from": "LED 4 long leg (through resistor)",
+    "to": "GP21"
    },
    {
     "from": "LED short legs",
@@ -479,8 +502,8 @@
   "description": "Alternate LED_1 & LED_3 on with LED_2 and LED_4",
   "parts": [
    "Raspberry Pi Pico",
-   "3 LEDs",
-   "3 resistors, 220-330 ohm"
+   "4 LEDs",
+   "4 resistors, 220-330 ohm"
   ],
   "wiring": [
    {
@@ -496,13 +519,16 @@
     "to": "GP20"
    },
    {
+    "from": "LED 4 long leg (through resistor)",
+    "to": "GP21"
+   },
+   {
     "from": "LED short legs",
     "to": "GND"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED.",
-   "The description mentions 4 LEDs, but this wiring uses 3."
+   "Put a 220-330 ohm resistor in series with each LED."
   ],
   "libraries": []
  },
