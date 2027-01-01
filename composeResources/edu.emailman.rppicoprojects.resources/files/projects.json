@@ -7,7 +7,7 @@
   "difficulty": "Beginner",
   "drawing": "led",
   "photo": null,
-  "description": "Blink the onboard LED once per second",
+  "description": "Blink the onboard LED once per second\nNote that the name of the onboard LED is \"LED\"\nNote that recent versions of MicroPython support the function toggle()",
   "parts": [
    "Raspberry Pi Pico"
   ],
@@ -25,7 +25,7 @@
   "difficulty": "Beginner",
   "drawing": "led",
   "photo": null,
-  "description": "Alternate blinking two LEDs once per second",
+  "description": "Alternately blink two LEDs once per second\nThe toggle() function will make this easy",
   "parts": [
    "Raspberry Pi Pico",
    "Red LED",
@@ -34,20 +34,20 @@
   ],
   "wiring": [
    {
-    "from": "Red LED long leg (through resistor)",
+    "from": "Red LED long leg",
     "to": "GP18"
    },
    {
-    "from": "Blue LED long leg (through resistor)",
+    "from": "Blue LED long leg",
     "to": "GP20"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -59,7 +59,7 @@
   "difficulty": "Beginner",
   "drawing": "led",
   "photo": null,
-  "description": "Blink the LEDs on GPIO 14 and 15 once per second",
+  "description": "Blink two LEDs once per second\nBoth on, then both off\nThe toggle() function will make this easy",
   "parts": [
    "Raspberry Pi Pico",
    "2 LEDs",
@@ -67,20 +67,20 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP14"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP15"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -100,16 +100,16 @@
   ],
   "wiring": [
    {
-    "from": "LED long leg (through resistor)",
+    "from": "LED long leg",
     "to": "GP18"
    },
    {
     "from": "LED short leg",
-    "to": "GND"
+    "to": "GND, through the resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between the LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -121,7 +121,7 @@
   "difficulty": "Beginner",
   "drawing": "button",
   "photo": null,
-  "description": "Turn on an LED when a pushbutton is pressed and held",
+  "description": "Turn on an LED when a pushbutton is pressed\nThe pushbutton connects its GPIO pin to 3.3V, so the pin reads 1 when pressed. Include Pin.PULL_DOWN in the pin definition so it reads 0 when the button is not pressed.",
   "parts": [
    "Raspberry Pi Pico",
    "LED",
@@ -130,12 +130,12 @@
   ],
   "wiring": [
    {
-    "from": "LED long leg (through resistor)",
+    "from": "LED long leg",
     "to": "GP18"
    },
    {
     "from": "LED short leg",
-    "to": "GND"
+    "to": "GND, through the resistor"
    },
    {
     "from": "Pushbutton, one side",
@@ -143,11 +143,13 @@
    },
    {
     "from": "Pushbutton, other side",
-    "to": "GND"
+    "to": "3V3"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between the LED's short leg and GND.",
+   "Connect the button to the 3V3 pin, not VBUS. VBUS is 5 volts and can damage the Pico.",
+   "Pico 2 and Pico 2 W only: if the program acts as if a button is still pressed after you let go, add a resistor of 8.2k ohms or less between the button's GPIO pin and GND."
   ],
   "libraries": []
  },
@@ -159,7 +161,7 @@
   "difficulty": "Beginner",
   "drawing": "button",
   "photo": null,
-  "description": "Turn on the red LED when a switch 1 is pressed and held\nTurn on the green LED when a switch 2 is pressed and held",
+  "description": "Turn on a red LED when switch 1 is pressed and held\nTurn on a green LED when switch 2 is pressed and held",
   "parts": [
    "Raspberry Pi Pico",
    "Red LED",
@@ -169,16 +171,16 @@
   ],
   "wiring": [
    {
-    "from": "Red LED long leg (through resistor)",
+    "from": "Red LED long leg",
     "to": "GP18"
    },
    {
-    "from": "Green LED long leg (through resistor)",
+    "from": "Green LED long leg",
     "to": "GP19"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    },
    {
     "from": "Switch 1 (left), one side",
@@ -186,7 +188,7 @@
    },
    {
     "from": "Switch 1 (left), other side",
-    "to": "GND"
+    "to": "3V3"
    },
    {
     "from": "Switch 2 (right), one side",
@@ -194,11 +196,13 @@
    },
    {
     "from": "Switch 2 (right), other side",
-    "to": "GND"
+    "to": "3V3"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND.",
+   "Connect each button to the 3V3 pin, not VBUS. VBUS is 5 volts and can damage the Pico.",
+   "Pico 2 and Pico 2 W only: if the program acts as if a button is still pressed after you let go, add a resistor of 8.2k ohms or less between each button's GPIO pin and GND."
   ],
   "libraries": []
  },
@@ -218,28 +222,28 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED 4 long leg (through resistor)",
+    "from": "LED 4 long leg",
     "to": "GP21"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -259,28 +263,28 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED 4 long leg (through resistor)",
+    "from": "LED 4 long leg",
     "to": "GP21"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -300,28 +304,28 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED 4 long leg (through resistor)",
+    "from": "LED 4 long leg",
     "to": "GP21"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -341,28 +345,28 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED 4 long leg (through resistor)",
+    "from": "LED 4 long leg",
     "to": "GP21"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -382,28 +386,28 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED 4 long leg (through resistor)",
+    "from": "LED 4 long leg",
     "to": "GP21"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -424,24 +428,24 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED 4 long leg (through resistor)",
+    "from": "LED 4 long leg",
     "to": "GP21"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    },
    {
     "from": "Pushbutton, one side",
@@ -449,11 +453,13 @@
    },
    {
     "from": "Pushbutton, other side",
-    "to": "GND"
+    "to": "3V3"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND.",
+   "Connect the button to the 3V3 pin, not VBUS. VBUS is 5 volts and can damage the Pico.",
+   "Pico 2 and Pico 2 W only: if the program acts as if a button is still pressed after you let go, add a resistor of 8.2k ohms or less between the button's GPIO pin and GND."
   ],
   "libraries": []
  },
@@ -465,7 +471,7 @@
   "difficulty": "Beginner",
   "drawing": "leds",
   "photo": null,
-  "description": "Alternate LED_1 & LED_3 on with LED_2 and LED_4",
+  "description": "Alternate LED_1 & LED_3 on with LED_2 and LED_4 off, then LED_1 & LED_3 off with LED_2 and LED_4 on",
   "parts": [
    "Raspberry Pi Pico",
    "4 LEDs",
@@ -473,28 +479,28 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED 4 long leg (through resistor)",
+    "from": "LED 4 long leg",
     "to": "GP21"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -514,24 +520,24 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -551,28 +557,28 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED 4 long leg (through resistor)",
+    "from": "LED 4 long leg",
     "to": "GP21"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -592,28 +598,28 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED 4 long leg (through resistor)",
+    "from": "LED 4 long leg",
     "to": "GP21"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -634,12 +640,12 @@
   ],
   "wiring": [
    {
-    "from": "LED long leg (through resistor)",
+    "from": "LED long leg",
     "to": "GP13"
    },
    {
     "from": "LED short leg",
-    "to": "GND"
+    "to": "GND, through the resistor"
    },
    {
     "from": "Potentiometer middle pin",
@@ -651,7 +657,7 @@
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between the LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -695,7 +701,10 @@
     "to": "3V3"
    }
   ],
-  "notes": [],
+  "notes": [
+   "Connect each button to the 3V3 pin, not VBUS. VBUS is 5 volts and can damage the Pico.",
+   "Pico 2 and Pico 2 W only: if the program acts as if a button is still pressed after you let go, add a resistor of 8.2k ohms or less between each button's GPIO pin and GND."
+  ],
   "libraries": []
  },
  {
@@ -832,20 +841,20 @@
   ],
   "wiring": [
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    },
    {
     "from": "Up button, one side",
@@ -865,7 +874,9 @@
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND.",
+   "Connect each button to the 3V3 pin, not VBUS. VBUS is 5 volts and can damage the Pico.",
+   "Pico 2 and Pico 2 W only: if the program acts as if a button is still pressed after you let go, add a resistor of 8.2k ohms or less between each button's GPIO pin and GND."
   ],
   "libraries": []
  },
@@ -976,7 +987,7 @@
    },
    {
     "from": "Count down button, other side",
-    "to": "GND"
+    "to": "3V3"
    },
    {
     "from": "Count up button, one side",
@@ -984,11 +995,13 @@
    },
    {
     "from": "Count up button, other side",
-    "to": "GND"
+    "to": "3V3"
    }
   ],
   "notes": [
-   "Use a common cathode display, so that turning a pin on lights its segment."
+   "Use a common cathode display, so that turning a pin on lights its segment.",
+   "Connect each button to the 3V3 pin, not VBUS. VBUS is 5 volts and can damage the Pico.",
+   "Pico 2 and Pico 2 W only: if the program acts as if a button is still pressed after you let go, add a resistor of 8.2k ohms or less between each button's GPIO pin and GND."
   ],
   "libraries": []
  },
@@ -1404,25 +1417,25 @@
     "to": "3V3 and GND"
    },
    {
-    "from": "Red LED long leg (through resistor)",
+    "from": "Red LED long leg",
     "to": "GP18"
    },
    {
-    "from": "Green LED long leg (through resistor)",
+    "from": "Green LED long leg",
     "to": "GP19"
    },
    {
-    "from": "Blue LED long leg (through resistor)",
+    "from": "Blue LED long leg",
     "to": "GP20"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
    "The motor driver and motor power supply is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin. Don't connect a motor directly to a GP pin.",
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": []
  },
@@ -1585,25 +1598,25 @@
     "to": "GP2"
    },
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
    "LED 1 lights below 3 cm, LED 2 from 3 to 40 cm, and LED 3 at 40 cm or more.",
-   "Put a 220-330 ohm resistor in series with each LED.",
+   "Put a 220-330 ohm resistor between each LED's short leg and GND.",
    "The sensor's power connection is not specified. Check the module's documentation, and never put more than 3.3V on a GP pin."
   ],
   "libraries": []
@@ -1973,25 +1986,25 @@
     "to": "3V3"
    },
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
    "The IR receiver pins are for a VS1838B, seen from the lens side.",
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": [
    {
@@ -2031,25 +2044,25 @@
     "to": "3V3"
    },
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
    "The IR receiver pins are for a VS1838B, seen from the lens side.",
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": [
    {
@@ -2089,25 +2102,25 @@
     "to": "3V3"
    },
    {
-    "from": "LED 1 long leg (through resistor)",
+    "from": "LED 1 long leg",
     "to": "GP18"
    },
    {
-    "from": "LED 2 long leg (through resistor)",
+    "from": "LED 2 long leg",
     "to": "GP19"
    },
    {
-    "from": "LED 3 long leg (through resistor)",
+    "from": "LED 3 long leg",
     "to": "GP20"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
    "The IR receiver pins are for a VS1838B, seen from the lens side.",
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": [
    {
@@ -2596,20 +2609,20 @@
     "to": "GND"
    },
    {
-    "from": "Red LED long leg (through resistor)",
+    "from": "Red LED long leg",
     "to": "GP18"
    },
    {
-    "from": "Yellow LED long leg (through resistor)",
+    "from": "Yellow LED long leg",
     "to": "GP17"
    },
    {
-    "from": "Green LED long leg (through resistor)",
+    "from": "Green LED long leg",
     "to": "GP16"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [],
@@ -3117,20 +3130,20 @@
     "to": "GND"
    },
    {
-    "from": "Green LED long leg (through resistor)",
+    "from": "Green LED long leg",
     "to": "GP14"
    },
    {
-    "from": "Blue LED long leg (through resistor)",
+    "from": "Blue LED long leg",
     "to": "GP15"
    },
    {
-    "from": "LED short legs",
-    "to": "GND"
+    "from": "Each LED short leg",
+    "to": "GND, through its own resistor"
    }
   ],
   "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
+   "Put a 220-330 ohm resistor between each LED's short leg and GND."
   ],
   "libraries": [
    {
