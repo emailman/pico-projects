@@ -19,25 +19,30 @@
  },
  {
   "number": "B2",
-  "id": "1a-timer",
-  "title": "Blink with a Timer",
-  "summary": "Use a software timer to blink an LED twice per second",
+  "id": "1b-toggle",
+  "title": "Alternate Two LEDs with Toggle",
+  "summary": "Alternately blink two LEDs once per second",
   "difficulty": "Beginner",
   "drawing": "led",
   "photo": null,
-  "description": "Use a software timer to blink an LED twice per second\nStop the timer and turn off the LED if CTRL-C is pressed",
+  "description": "Alternate blinking two LEDs once per second",
   "parts": [
    "Raspberry Pi Pico",
-   "LED",
-   "Resistor, 220-330 ohm"
+   "Red LED",
+   "Blue LED",
+   "2 resistors, 220-330 ohm"
   ],
   "wiring": [
    {
-    "from": "LED long leg (through resistor)",
+    "from": "Red LED long leg (through resistor)",
     "to": "GP18"
    },
    {
-    "from": "LED short leg",
+    "from": "Blue LED long leg (through resistor)",
+    "to": "GP20"
+   },
+   {
+    "from": "LED short legs",
     "to": "GND"
    }
   ],
@@ -81,30 +86,25 @@
  },
  {
   "number": "B4",
-  "id": "1b",
-  "title": "Alternate Two LEDs",
-  "summary": "Alternate blinking two LEDs once per second",
+  "id": "1a-timer",
+  "title": "Blink with a Timer",
+  "summary": "Use a software timer to blink an LED twice per second",
   "difficulty": "Beginner",
   "drawing": "led",
   "photo": null,
-  "description": "Alternate blinking two LEDs once per second",
+  "description": "Use a software timer to blink an LED twice per second\nStop the timer and turn off the LED if CTRL-C is pressed",
   "parts": [
    "Raspberry Pi Pico",
-   "Red LED",
-   "Blue LED",
-   "2 resistors, 220-330 ohm"
+   "LED",
+   "Resistor, 220-330 ohm"
   ],
   "wiring": [
    {
-    "from": "Red LED long leg (through resistor)",
+    "from": "LED long leg (through resistor)",
     "to": "GP18"
    },
    {
-    "from": "Blue LED long leg (through resistor)",
-    "to": "GP20"
-   },
-   {
-    "from": "LED short legs",
+    "from": "LED short leg",
     "to": "GND"
    }
   ],
@@ -115,40 +115,6 @@
  },
  {
   "number": "B5",
-  "id": "1b-toggle",
-  "title": "Alternate Two LEDs with Toggle",
-  "summary": "Alternately blink two LEDs once per second",
-  "difficulty": "Beginner",
-  "drawing": "led",
-  "photo": null,
-  "description": "Alternate blinking two LEDs once per second",
-  "parts": [
-   "Raspberry Pi Pico",
-   "Red LED",
-   "Blue LED",
-   "2 resistors, 220-330 ohm"
-  ],
-  "wiring": [
-   {
-    "from": "Red LED long leg (through resistor)",
-    "to": "GP18"
-   },
-   {
-    "from": "Blue LED long leg (through resistor)",
-    "to": "GP20"
-   },
-   {
-    "from": "LED short legs",
-    "to": "GND"
-   }
-  ],
-  "notes": [
-   "Put a 220-330 ohm resistor in series with each LED."
-  ],
-  "libraries": []
- },
- {
-  "number": "B6",
   "id": "1c",
   "title": "Use a Pushbutton to control an LED",
   "summary": "Turn on an LED while a pushbutton is pressed and held",
@@ -186,7 +152,7 @@
   "libraries": []
  },
  {
-  "number": "B7",
+  "number": "B6",
   "id": "1d",
   "title": "Use Two Buttons to Control Two LEDs",
   "summary": "Turn on the red or green LED while switch 1 or switch 2 is held",
@@ -237,7 +203,7 @@
   "libraries": []
  },
  {
-  "number": "B8",
+  "number": "B7",
   "id": "2a",
   "title": "Turn 4 LEDs On and Off in Order",
   "summary": "Turn 4 LEDs on in order, then off in order",
@@ -278,7 +244,7 @@
   "libraries": []
  },
  {
-  "number": "B9",
+  "number": "B8",
   "id": "2b",
   "title": "Turn 4 LEDs on, then turn them off in reverse",
   "summary": "Turn 4 LEDs on in order, then off in reverse order",
@@ -319,7 +285,7 @@
   "libraries": []
  },
  {
-  "number": "B10",
+  "number": "B9",
   "id": "2c",
   "title": "Blink Back and Forth",
   "summary": "Blink each LED in order, then in reverse order",
@@ -360,7 +326,7 @@
   "libraries": []
  },
  {
-  "number": "B11",
+  "number": "B10",
   "id": "2d",
   "title": "Show Circulating LEDs",
   "summary": "Circulate the LEDs in order (1-4) forever",
@@ -401,7 +367,7 @@
   "libraries": []
  },
  {
-  "number": "B12",
+  "number": "B11",
   "id": "2e",
   "title": "Show Circulating LEDs in Reverse",
   "summary": "Circulate the LEDs in reverse order (4-1) forever",
@@ -442,7 +408,7 @@
   "libraries": []
  },
  {
-  "number": "B13",
+  "number": "B12",
   "id": "2f",
   "title": "Show Button-Controlled LED Chase",
   "summary": "Circulate the LEDs in order while a pushbutton is pressed",
@@ -492,7 +458,7 @@
   "libraries": []
  },
  {
-  "number": "B14",
+  "number": "B13",
   "id": "2g",
   "title": "Show Alternating LED Pairs",
   "summary": "Alternate LEDs 1 & 3 with LEDs 2 & 4",
@@ -533,7 +499,7 @@
   "libraries": []
  },
  {
-  "number": "B15",
+  "number": "B14",
   "id": "3bit-counter",
   "title": "3-Bit Binary Counter",
   "summary": "Count from 0 to 7 in binary using 3 LEDs",
@@ -570,7 +536,7 @@
   "libraries": []
  },
  {
-  "number": "B16",
+  "number": "B15",
   "id": "3a",
   "title": "4-Bit Binary Counter",
   "summary": "Count from 0 to 15 in binary using 4 LEDs",
@@ -611,7 +577,7 @@
   "libraries": []
  },
  {
-  "number": "B17",
+  "number": "B16",
   "id": "3b",
   "title": "Binary Count Up and Down",
   "summary": "Count from 0 to 15 and back down to 0 in binary using 4 LEDs",
@@ -652,7 +618,7 @@
   "libraries": []
  },
  {
-  "number": "B18",
+  "number": "B17",
   "id": "6a",
   "title": "LED Dimmer",
   "summary": "Control LED brightness with a potentiometer (PWM)",
@@ -690,7 +656,7 @@
   "libraries": []
  },
  {
-  "number": "B19",
+  "number": "B18",
   "id": "8a",
   "title": "Two-Tone Buzzer",
   "summary": "Play a 1000 Hz or 2000 Hz tone depending on which pushbutton is pressed",
@@ -733,7 +699,7 @@
   "libraries": []
  },
  {
-  "number": "B20",
+  "number": "B19",
   "id": "11a",
   "title": "Mary Had a Little Lamb",
   "summary": "Play \"Mary Had a Little Lamb\" on a buzzer using PWM",
@@ -759,7 +725,7 @@
   "libraries": []
  },
  {
-  "number": "B21",
+  "number": "B20",
   "id": "15a",
   "title": "Read a Joystick",
   "summary": "Print the x and y values from a joystick",
@@ -787,7 +753,7 @@
   "libraries": []
  },
  {
-  "number": "B22",
+  "number": "B21",
   "id": "21",
   "title": "10-Segment LED Bar",
   "summary": "Light a 10-segment LED bar display from low to high",

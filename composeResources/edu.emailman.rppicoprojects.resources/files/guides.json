@@ -1,0 +1,316 @@
+[
+ {
+  "id": "pico-setup",
+  "number": "S1",
+  "title": "Installing the Pico Card and MicroPython",
+  "summary": "Connect your Pico to the computer and put MicroPython on it",
+  "drawing": "guide_pico",
+  "photo": null,
+  "sections": [
+   {
+    "heading": "What you need",
+    "text": "",
+    "steps": [],
+    "bullets": [
+     "Raspberry Pi Pico, Pico W, Pico 2 or Pico 2 W with header pins",
+     "Breadboard",
+     "Micro USB cable that carries data. Some cables only charge, and the computer won't see the Pico with one of those."
+    ]
+   },
+   {
+    "heading": "Which Pico do you have?",
+    "text": "The name is printed on the board. All four models are the same size and have the same pin layout. They differ in speed, memory and wireless.",
+    "steps": [],
+    "bullets": [
+     "Pico: the original model, with 264 KB of memory and 2 MB of storage. It has no wireless.",
+     "Pico W: a Pico with Wi-Fi and Bluetooth added.",
+     "Pico 2: a newer, faster model with about twice the memory (520 KB) and twice the storage (4 MB). It has no wireless.",
+     "Pico 2 W: a Pico 2 with Wi-Fi and Bluetooth added.",
+     "Projects that use Wi-Fi need a Pico W or Pico 2 W."
+    ]
+   },
+   {
+    "heading": "Place the Pico on the breadboard",
+    "text": "",
+    "steps": [
+     "Leave the USB cable unplugged.",
+     "Turn the Pico so its USB connector is at the end of the breadboard.",
+     "Line up the pins so one row goes on each side of the breadboard's center gap.",
+     "Press down firmly and evenly on both sides until the pins are all the way in. Avoid pressing any of the components on the board. It might help to use a cloth or glove when pushing the pins in to protect your fingers. Check that all the pins are fully and equally inserted in the breadboard."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "Install MicroPython",
+    "text": "You only need to do this once for each Pico.",
+    "steps": [
+     "Find the name of your board. Each one needs its own MicroPython file.",
+     "Use the links below to open the page for your board. Under Releases, download the .uf2 file marked (latest).",
+     "Hold down the white BOOTSEL button on the Pico, plug the USB cable into the computer, then let go of the button.",
+     "A new drive appears on the computer. It is named RPI-RP2 for a Pico or Pico W, and RP2350 for a Pico 2 or Pico 2 W.",
+     "Drag the .uf2 file onto that drive.",
+     "Wait a few seconds. The drive disappears and the Pico restarts with MicroPython installed."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "If it doesn't work",
+    "text": "",
+    "steps": [],
+    "bullets": [
+     "No new drive: unplug the Pico and try again, holding BOOTSEL before you plug it in. If that doesn't help, try another USB cable.",
+     "The Pico doesn't respond afterward: check that the file you downloaded is for your exact board, then install it again."
+    ]
+   },
+   {
+    "heading": "Next step",
+    "text": "Choose an editor to write your programs. Each one has its own guide.",
+    "steps": [],
+    "bullets": [
+     "Mu (guide S2). Pros: the simplest screen, with a few large buttons. Cons: it has few features and is no longer updated.",
+     "Thonny (guide S3). Pros: easy to learn, still updated, and can save files straight to the Pico. Cons: it has fewer tools for large projects.",
+     "PyCharm (guide S4). Pros: finds mistakes as you type, suggests code, and handles large projects well. Cons: it is a bigger program, needs a plugin, and takes the longest to set up and learn."
+    ]
+   }
+  ],
+  "links": [
+   {
+    "label": "MicroPython for Pico",
+    "url": "https://micropython.org/download/RPI_PICO/"
+   },
+   {
+    "label": "MicroPython for Pico W",
+    "url": "https://micropython.org/download/RPI_PICO_W/"
+   },
+   {
+    "label": "MicroPython for Pico 2",
+    "url": "https://micropython.org/download/RPI_PICO2/"
+   },
+   {
+    "label": "MicroPython for Pico 2 W",
+    "url": "https://micropython.org/download/RPI_PICO2_W/"
+   }
+  ]
+ },
+ {
+  "id": "mu",
+  "number": "S2",
+  "title": "Using MicroPython with the Mu Editor",
+  "summary": "Write and run programs in Mu, a simple editor for beginners",
+  "drawing": "guide_mu",
+  "photo": null,
+  "sections": [
+   {
+    "heading": "Before you start",
+    "text": "",
+    "steps": [],
+    "bullets": [
+     "Install MicroPython on your Pico first. See the guide S1.",
+     "Mu still works, but its makers stopped updating it in 2025."
+    ]
+   },
+   {
+    "heading": "Set up Mu",
+    "text": "",
+    "steps": [
+     "Download Mu from the link below and install it.",
+     "Plug in your Pico without holding the BOOTSEL button.",
+     "Open Mu and click Mode.",
+     "Choose RP2040 and click OK. This is Mu's mode for the Raspberry Pi Pico."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "Run your first program",
+    "text": "",
+    "steps": [
+     "Click New.",
+     "Type this line: print(\"Hello from my Pico\")",
+     "Click Save and give the file a name that ends in .py.",
+     "Click Run. Your message appears in the REPL at the bottom of the window.",
+     "To stop a program that keeps running, click in the REPL and press Ctrl+C."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "Save files on the Pico",
+    "text": "A program named main.py starts by itself whenever the Pico gets power, even without a computer. Library files for your projects also need to be on the Pico.",
+    "steps": [
+     "If the REPL is open, click REPL to close it. The REPL and Files can't be used at the same time.",
+     "Click Files. The files on your Pico are on the left and the files on your computer are on the right.",
+     "To copy a file to the Pico, drag it from the right side to the left.",
+     "To make a program start by itself, right-click it on the right side and choose Write to main.py on device."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "If it doesn't work",
+    "text": "",
+    "steps": [],
+    "bullets": [
+     "Mu can't find the Pico: close Thonny, PyCharm and any other program that is using it, then unplug the Pico and plug it in again.",
+     "A file isn't in the list on the right: save it in the folder that Mu opens when you click Save."
+    ]
+   }
+  ],
+  "links": [
+   {
+    "label": "Download Mu",
+    "url": "https://codewith.mu/en/download"
+   }
+  ]
+ },
+ {
+  "id": "thonny",
+  "number": "S3",
+  "title": "Using MicroPython on Thonny",
+  "summary": "Write and run programs in Thonny, and save them on your Pico",
+  "drawing": "guide_thonny",
+  "photo": null,
+  "sections": [
+   {
+    "heading": "Before you start",
+    "text": "Install MicroPython on your Pico first. See the guide S1.",
+    "steps": [],
+    "bullets": []
+   },
+   {
+    "heading": "Set up Thonny",
+    "text": "",
+    "steps": [
+     "Download Thonny from the link below and install it.",
+     "Plug in your Pico without holding the BOOTSEL button.",
+     "Open Thonny. Click the Python version in the bottom-right corner of the window.",
+     "Choose MicroPython (Raspberry Pi Pico).",
+     "The Shell at the bottom shows the MicroPython version and the >>> prompt. Your Pico is connected."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "Run your first program",
+    "text": "",
+    "steps": [
+     "Open a new file with File > New.",
+     "Type this line: print(\"Hello from my Pico\")",
+     "Click the green Run button or press F5.",
+     "If Thonny asks where to save, choose This computer and give the file a name that ends in .py.",
+     "Your message appears in the Shell.",
+     "To stop a program that keeps running, click the red Stop button."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "Save files on the Pico",
+    "text": "A program named main.py starts by itself whenever the Pico gets power, even without a computer. Library files for your projects also need to be on the Pico.",
+    "steps": [
+     "Stop any program that is running.",
+     "Open the file you want to copy.",
+     "Choose File > Save copy.",
+     "Choose Raspberry Pi Pico.",
+     "Type the file name and click OK. Use main.py for a program that should start by itself. Keep the original name for a library file.",
+     "To see the files on your Pico, choose View > Files."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "If it doesn't work",
+    "text": "",
+    "steps": [],
+    "bullets": [
+     "Thonny can't find the Pico: click the red Stop button to connect again. Then close Mu, PyCharm and any other program that is using the Pico.",
+     "Still not connected: unplug the Pico, plug it in again, and click Stop once more."
+    ]
+   }
+  ],
+  "links": [
+   {
+    "label": "Download Thonny",
+    "url": "https://thonny.org"
+   }
+  ]
+ },
+ {
+  "id": "pycharm",
+  "number": "S4",
+  "title": "Using MicroPython on PyCharm",
+  "summary": "Set up PyCharm with the MicroPython Tools plugin",
+  "drawing": "guide_pycharm",
+  "photo": null,
+  "sections": [
+   {
+    "heading": "Before you start",
+    "text": "",
+    "steps": [],
+    "bullets": [
+     "Install MicroPython on your Pico first. See the guide S1.",
+     "PyCharm is a professional editor with more features and more setup. Mu or Thonny is easier for a first project."
+    ]
+   },
+   {
+    "heading": "Install the plugin",
+    "text": "",
+    "steps": [
+     "Download PyCharm from the link below and install it.",
+     "Open PyCharm and create a new project.",
+     "Open File > Settings > Plugins and click the Marketplace tab.",
+     "Search for MicroPython Tools, click Install, and restart PyCharm if it asks. The main features are free, and you don't need the paid Pro version."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "Connect to your Pico",
+    "text": "",
+    "steps": [
+     "Plug in your Pico without holding the BOOTSEL button.",
+     "Open File > Settings > Languages & Frameworks > MicroPython Tools.",
+     "Check the box for Enable MicroPython support.",
+     "Under Connection, choose Serial, then pick your Pico's port. On Windows the name starts with COM.",
+     "Click OK.",
+     "Open the MicroPython Tools window and click Connect. The files on your Pico appear in the File System tab."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "Run your first program",
+    "text": "",
+    "steps": [
+     "Right-click your project folder and choose New > Python File.",
+     "Type this line: print(\"Hello from my Pico\")",
+     "Right-click in the file and choose Execute File in REPL.",
+     "Your message appears in the REPL tab.",
+     "To stop a program that keeps running, click Interrupt in the REPL tab."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "Save files on the Pico",
+    "text": "A program named main.py starts by itself whenever the Pico gets power, even without a computer. Library files for your projects also need to be on the Pico.",
+    "steps": [
+     "Right-click the file in your project and choose Upload to MicroPython Device.",
+     "Check that it appears in the File System tab.",
+     "If you uploaded main.py, click Soft Reset in the REPL tab to start it."
+    ],
+    "bullets": []
+   },
+   {
+    "heading": "If it doesn't work",
+    "text": "",
+    "steps": [],
+    "bullets": [
+     "The port is busy: close Mu, Thonny and any other program that is using the Pico, then click Connect again.",
+     "PyCharm underlines machine or utime in red: open the MicroPython Tools settings, check Enable MicroPython type hints, and install the package for your board."
+    ]
+   }
+  ],
+  "links": [
+   {
+    "label": "Download PyCharm",
+    "url": "https://www.jetbrains.com/pycharm/download/"
+   },
+   {
+    "label": "MicroPython Tools help",
+    "url": "https://github.com/lukaskremla/micropython-tools-jetbrains/blob/main/DOCUMENTATION.md"
+   }
+  ]
+ }
+]

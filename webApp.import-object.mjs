@@ -795,10 +795,17 @@ const js_code = {
     'androidx.compose.material3.internal.weakMap_js_code' : () => (new WeakMap()),
     'androidx.compose.material3.internal.set_$external_fun' : (_this, p0, p1) => _this.set(p0, p1),
     'androidx.compose.material3.internal.get_$external_fun' : (_this, p0) => _this.get(p0),
-    'edu.emailman.rppicoprojects.setHash' : (hash) => { window.location.hash = hash; },
     'edu.emailman.rppicoprojects.currentHash' : () => window.location.hash,
     'edu.emailman.rppicoprojects.onHashChange' : (callback) => { window.addEventListener('hashchange', () => callback()); },
+    'edu.emailman.rppicoprojects.setHash' : (hash) => { window.location.hash = hash; },
     'edu.emailman.rppicoprojects.setPageTitle' : (title) => { document.title = title; },
+    'edu.emailman.rppicoprojects.openLink' : (url) => {
+            const link = document.createElement('a');
+            link.href = url;
+            link.target = '_blank';
+            link.rel = 'noopener';
+            link.click();
+        },
     'edu.emailman.rppicoprojects.downloadText' : (fileName, text) => {
             const url = URL.createObjectURL(new Blob([text], { type: 'text/x-python' }));
             const link = document.createElement('a');
